@@ -165,6 +165,13 @@ nav div{gap:0 20px}
 <p class="sub">Personal projects you can open, read and run. None of this is employer or client code.</p>
 <!-- Newest project first. Copy one article to add another, and set --c to var(--coral), var(--teal), var(--blue) or #a8650a. -->
 <article class="proj">
+<a class="can" style="--c:var(--blue)" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/02-kube-triage-mcp"><h3>Kubernetes triage tools for AI agents</h3><span>Python, Model Context Protocol, RBAC, Docker, GitHub Actions</span></a>
+<div><p>Three read-only tools that let an AI agent find out why a pod is failing, without the power to change anything. Passwords in logs are masked, and every call is recorded.</p>
+<ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>Built</li><li>Scanned</li><li>Run on a real cluster</li></ul>
+<p>On every change, a script breaks three workloads in three ways, checks that the tools name each cause, and checks that Kubernetes refuses anything beyond reading.</p>
+<p><a href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/02-kube-triage-mcp">Read the code and design notes</a></p></div>
+</article>
+<article class="proj">
 <a class="can" style="--c:var(--teal)" href="https://github.com/saniashaikh2025/slo-burn-rate-lab"><h3>SLO burn-rate alerting on Kubernetes</h3><span>Prometheus, Grafana, Helm, Go, GitHub Actions</span></a>
 <div><p>A small service with two reliability targets: how many requests succeed, and how fast they finish. An alert goes out when a bad release uses up the allowed failures too quickly.</p>
 <ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>Scanned</li><li>Broken on purpose</li><li>Rolled back</li></ul>
