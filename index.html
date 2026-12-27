@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Saniya Shaikh, Senior DevOps Engineer</title>
+<meta name="description" content="Portfolio of Saniya Shaikh, Senior DevOps Engineer: working projects in Kubernetes, AWS, Google Cloud, Terraform and CI/CD.">
+<meta property="og:title" content="Saniya Shaikh, Senior DevOps Engineer">
+<meta property="og:description" content="Working projects in Kubernetes, AWS, Google Cloud, Terraform and CI/CD.">
+<meta property="og:type" content="website">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='7' fill='%2300463c'/%3E%3Cpath d='M6 16h20' stroke='%23e6f5c8' stroke-width='4'/%3E%3Ccircle cx='16' cy='16' r='5' fill='%23fff' stroke='%23ff6f59' stroke-width='3'/%3E%3C/svg%3E">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@700&family=Inter:wght@400;600&display=swap">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#fff,#0b1916);--ink:light-dark(#10231f,#e9f1ee);--soft:light-dark(#4b5f5a,#a9bdb7);--rule:light-dark(#cfd9d6,#29403a);--link:light-dark(#00594c,#bfe39a);--green:#00463c;--lime:#e6f5c8;--coral:#ff6f59}
+*,::before,::after{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+h1,h2,h3{font-family:"Inter Tight",Inter,system-ui,sans-serif;line-height:1.08;margin:0;text-wrap:balance}
+h1{font-size:clamp(34px,5.4vw,60px);max-width:20ch}
+h2{font-size:clamp(28px,3.4vw,40px);margin-bottom:28px}
+h3{font-size:22px}
+p{margin:0;max-width:66ch}
+a{color:var(--link);text-underline-offset:3px}
+a:focus-visible{outline:3px solid var(--coral);outline-offset:3px;border-radius:3px}
+.band{padding-block:clamp(44px,6vw,84px);padding-inline:max(5vw,18px)}
+.in{max-width:1180px;margin-inline:auto}
+.top{background:var(--green);color:#fff}
+.top a{color:#fff}
+nav{display:flex;flex-wrap:wrap;justify-content:space-between;gap:4px 24px;padding-block:14px;margin-bottom:clamp(36px,6vw,76px)}
+nav b{padding-block:10px}
+nav div{display:flex;flex-wrap:wrap;gap:0 22px}
+nav a{padding-block:10px;text-decoration:none}
+nav a:hover{text-decoration:underline}
+.lead{font-size:19px;margin-top:20px;color:#dcebe6}
+.act{display:flex;flex-wrap:wrap;gap:12px;margin-top:28px}
+.act a{padding:12px 20px;border-radius:6px;font-weight:600;text-decoration:none;border:2px solid var(--lime)}
+.act a:first-child{background:var(--lime);color:var(--green)}
+.top{padding-top:0}
+.route{list-style:none;display:grid;grid-template-columns:repeat(5,minmax(0,1fr));margin:clamp(44px,6vw,76px) 0 0;padding:0}
+.route li{position:relative;padding:54px 16px 0 0}
+.route li::before{content:"";position:absolute;top:16px;left:20px;right:-20px;height:8px;background:var(--lime)}
+.route li:last-child::before{display:none}
+.route li::after{content:"";position:absolute;top:0;left:0;width:40px;height:40px;border-radius:50%;background:var(--green);border:6px solid #fff}
+.route li:last-child::after{border-color:var(--coral);background:#fff}
+.route b{display:block}
+.route span{color:#cfe2dc;font-size:15px;line-height:1.45;display:block}
+.cap{margin-top:26px;font-size:15px;color:#cfe2dc}
+.proj{border-top:4px solid var(--link);padding-block:24px 34px;display:grid;grid-template-columns:minmax(0,5fr) minmax(0,7fr);gap:16px 48px}
+.proj p+p{margin-top:12px}
+.tags{color:var(--soft);font-size:15px;margin-top:10px}
+.cols{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,300px),1fr));gap:26px 48px}
+.cols p{color:var(--soft);margin-top:6px}
+.job{display:grid;grid-template-columns:190px minmax(0,1fr);gap:4px 32px;padding-block:20px;border-top:1px solid var(--rule)}
+.job time,.job span{color:var(--soft)}
+.job p{margin-top:6px}
+ul.cert{margin:0;padding-left:20px}
+ul.cert li{padding-block:4px}
+footer{background:var(--green);color:#fff}
+footer a{color:var(--lime)}
+footer p{margin-top:14px}
+@media(max-width:760px){
+.route{grid-template-columns:1fr}
+.route li{padding:0 0 26px 56px}
+.route li::before{top:20px;bottom:-20px;left:16px;right:auto;width:8px;height:auto}
+.route li:last-child{padding-bottom:0}
+.proj,.job{grid-template-columns:1fr}
+}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
+</style>
+</head>
+<body>
+<header class="band top"><div class="in">
+<nav aria-label="Main"><b>Saniya Shaikh</b><div><a href="#projects">Projects</a><a href="#skills">Skills</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div></nav>
+<h1>I build cloud platforms and the pipelines that release to them.</h1>
+<p class="lead">Senior DevOps Engineer with 8+ years of experience across cloud infrastructure and DevOps on AWS and Google Cloud. Certified Kubernetes Administrator, based in India.</p>
+<div class="act"><a href="#projects">See the projects</a><a href="https://www.linkedin.com/in/saniya-shaikh-bb1897321">LinkedIn</a></div>
+<ol class="route">
+<li><b>Commit</b><span>Every change starts in Git</span></li>
+<li><b>Test</b><span>Code style and unit tests</span></li>
+<li><b>Build</b><span>Small container, non-root user</span></li>
+<li><b>Scan</b><span>Known security holes stop the release</span></li>
+<li><b>Run</b><span>Installed and checked on a real cluster</span></li>
+</ol>
+<p class="cap">The route every change takes in my first project below.</p>
+</div></header>
+
+<main>
+<section class="band" id="projects"><div class="in">
+<h2>Projects</h2>
+<!-- Newest project first. Copy one article to add another. -->
+<article class="proj">
+<div><h3>DORA metrics service on Kubernetes</h3>
+<p class="tags">Python, Docker, Kubernetes, Helm, GitHub Actions, Trivy, Prometheus metrics</p></div>
+<div><p>A small API that shows how well a team delivers software: how often it deploys, how long a change takes to go live, how many deployments fail, and how fast failures are fixed.</p>
+<p>Each change is installed on a temporary Kubernetes cluster and checked there. The security scan found high-severity issues in libraries bundled with pip, so the final image leaves pip out.</p>
+<p><a href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/01-dora-metrics-service">Code, instructions and design notes</a></p></div>
+</article>
+<p class="tags">These are personal projects. None of this is employer or client code.</p>
+</div></section>
+
+<section class="band" id="skills" style="padding-top:0"><div class="in">
+<h2>Skills</h2>
+<div class="cols">
+<div><h3>Cloud</h3><p>AWS, Google Cloud, VPC networking, IAM, firewall rules</p></div>
+<div><h3>Containers</h3><p>Kubernetes, Google Kubernetes Engine, Docker, Helm</p></div>
+<div><h3>CI/CD</h3><p>Jenkins, GitHub Actions, GitLab CI, Argo CD, Git</p></div>
+<div><h3>Automation</h3><p>Terraform, Ansible, Python, Bash, PowerShell</p></div>
+<div><h3>Monitoring</h3><p>Prometheus, Grafana, Amazon CloudWatch, Google Cloud Monitoring, ELK</p></div>
+<div><h3>Operations</h3><p>Linux, Windows Server, incident and change management, ServiceNow, Jira</p></div>
+</div>
+</div></section>
+
+<section class="band" id="experience" style="padding-top:0"><div class="in">
+<h2>Experience</h2>
+<div class="job"><time>Jun 2026 to present</time><div><h3>Senior DevOps Engineer</h3><span>Cognizant</span><p>CI/CD pipelines and Google Kubernetes Engine deployments on Google Cloud, release validation, access permissions and root-cause analysis.</p></div></div>
+<div class="job"><time>Feb 2026 to Apr 2026</time><div><h3>Cloud / DevOps Engineer</h3><span>Synechron</span><p>CI/CD workflows, Docker environments, Kubernetes deployments and incident investigation.</p></div></div>
+<div class="job"><time>Jan 2021 to Feb 2026</time><div><h3>Senior Cloud &amp; DevOps Engineer</h3><span>Asics Technologies Pvt. Ltd.</span><p>AWS and Google Cloud infrastructure with Terraform, Jenkins pipelines, Docker, Kubernetes and Linux administration.</p></div></div>
+<div class="job"><time>Jan 2018 to Dec 2020</time><div><h3>Cloud Engineer</h3><span>Valentrix Infrastructure Private Limited</span><p>AWS infrastructure, Linux and Windows servers, monitoring, backup and recovery.</p></div></div>
+</div></section>
+
+<section class="band" style="padding-top:0"><div class="in cols">
+<div><h2>Certifications</h2><ul class="cert"><li>Certified Kubernetes Administrator (CKA)</li><li>AWS Certified Solutions Architect – Associate</li><li>AWS Certified Cloud Practitioner</li><li>Google Cloud Associate Cloud Engineer</li></ul></div>
+<div><h2>Education</h2><p>Bachelor of Computer Applications, 2020</p></div>
+</div></section>
+</main>
+
+<footer class="band" id="contact"><div class="in">
+<h2 style="margin:0">Get in touch</h2>
+<p>Message me on <a href="https://www.linkedin.com/in/saniya-shaikh-bb1897321">LinkedIn</a>, or see my code on <a href="https://github.com/saniashaikh2025">GitHub</a>.</p>
+</div></footer>
+</body>
+</html>
