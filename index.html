@@ -165,6 +165,13 @@ nav div{gap:0 20px}
 <p class="sub">Personal projects you can open, read and run. None of this is employer or client code.</p>
 <!-- Newest project first. Copy one article to add another, and set --c to var(--coral), var(--teal), var(--blue) or #a8650a. -->
 <article class="proj">
+<a class="can" style="--c:#a8650a" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/03-llm-gateway"><h3>LLM gateway with token budgets</h3><span>Python, FastAPI, Valkey, Kubernetes, Prometheus metrics</span></a>
+<div><p>One address in front of several AI model providers. It gives each team a daily token budget and moves to a backup provider when the first one fails.</p>
+<ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>Built</li><li>Scanned</li><li>Broken on purpose</li></ul>
+<p>On every change, a script sends 300 requests at once to check that the budget holds, then switches off the main provider and checks that the backup answers. The providers are stand-ins, so no real model is called.</p>
+<p><a href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/03-llm-gateway">Read the code and design notes</a></p></div>
+</article>
+<article class="proj">
 <a class="can" style="--c:var(--blue)" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/02-kube-triage-mcp"><h3>Kubernetes triage tools for AI agents</h3><span>Python, Model Context Protocol, RBAC, Docker, GitHub Actions</span></a>
 <div><p>Three read-only tools that let an AI agent find out why a pod is failing, without the power to change anything. Common password formats in logs are masked, and every tool call is recorded.</p>
 <ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>Built</li><li>Scanned</li><li>Run on a real cluster</li></ul>
