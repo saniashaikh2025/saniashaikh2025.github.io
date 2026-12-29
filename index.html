@@ -165,6 +165,13 @@ nav div{gap:0 20px}
 <p class="sub">Personal projects you can open, read and run. None of this is employer or client code.</p>
 <!-- Newest project first. Copy one article to add another, and set --c to var(--coral), var(--teal), var(--blue) or #a8650a. -->
 <article class="proj">
+<a class="can" style="--c:var(--teal)" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/05-prompt-eval-gate"><h3>Prompt test gate for an AI feature</h3><span>Python, LLM evaluation, llama.cpp, Kubernetes, GitHub Actions</span></a>
+<div><p>A gate that tests a new AI prompt against the live one, on the same 50 questions, before it may go live. If the new prompt is worse, or the test cannot finish, the live prompt stays.</p>
+<ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>Built</li><li>Scanned</li><li>Run with a real model</li></ul>
+<p>On every change, a small open model answers the questions on a temporary Kubernetes cluster. A script checks that a poor prompt is blocked, a better one goes live, and nothing changes when the model is down.</p>
+<p><a href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/05-prompt-eval-gate">Read the code and design notes</a></p></div>
+</article>
+<article class="proj">
 <a class="can" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/04-aws-eks-terraform"><h3>AWS network and EKS in Terraform</h3><span>Terraform, AWS, Amazon EKS, IAM, GitHub Actions, Trivy</span></a>
 <div><p>Terraform modules for a private AWS network and a Kubernetes cluster inside it. The same code gives a cheaper dev setup and a stricter production one.</p>
 <ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>Simulated</li><li>Scanned</li></ul>
