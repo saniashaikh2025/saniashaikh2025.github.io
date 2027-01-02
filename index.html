@@ -165,6 +165,13 @@ nav div{gap:0 20px}
 <p class="sub">Personal projects you can open, read and run. None of this is employer or client code.</p>
 <!-- Newest project first. Copy one article to add another, and set --c to var(--coral), var(--teal), var(--blue) or #a8650a. -->
 <article class="proj">
+<a class="can" style="--c:var(--coral)" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/10-cicd-promotion-pipeline"><h3>CI/CD promotion pipeline</h3><span>CI/CD, GitHub Actions, GitLab CI, deployment gates, Cosign, OIDC, Python</span></a>
+<div><p>A reusable multi-environment pipeline that builds once and promotes the same signed image digest through dev, staging and prod, with each promotion decided by a tested policy gate.</p>
+<ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>CI gated</li></ul>
+<p>The gate evaluates deployment evidence — tests, coverage, vulnerabilities, image signing, smoke results, error budget, approvals, change window — and returns promote, hold or rollback with reasons. Policy engine and tests are real; example evidence is simulated and no live cloud deploy happens in the repo.</p>
+<p><a href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/10-cicd-promotion-pipeline">Read the code and design notes</a></p></div>
+</article>
+<article class="proj">
 <a class="can" style="--c:var(--teal)" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/09-devsecops-pipeline-guard"><h3>DevSecOps pipeline guard</h3><span>DevSecOps, GitHub Actions security, supply-chain, OIDC, Python</span></a>
 <div><p>A dependency-free checker that flags CI/CD supply-chain mistakes in GitHub Actions workflows before they reach a runner.</p>
 <ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>CI gated</li></ul>
