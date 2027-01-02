@@ -165,6 +165,20 @@ nav div{gap:0 20px}
 <p class="sub">Personal projects you can open, read and run. None of this is employer or client code.</p>
 <!-- Newest project first. Copy one article to add another, and set --c to var(--coral), var(--teal), var(--blue) or #a8650a. -->
 <article class="proj">
+<a class="can" style="--c:var(--blue)" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/08-terraform-plan-risk-checker"><h3>Terraform plan risk checker</h3><span>Terraform, AWS, GCP, Python, CI/CD, DevSecOps</span></a>
+<div><p>A pre-apply gate that reads <code>terraform show -json</code> output and flags the changes reviewers most often miss in a long plan.</p>
+<ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>CI gated</li></ul>
+<p>It catches destructive deletes, internet-open ingress, public buckets, unencrypted storage and wildcard IAM across AWS and GCP resources. Pure Python standard library, no cloud calls; example plans are hand-written fixtures, and it does not replace OPA/Sentinel/Checkov.</p>
+<p><a href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/08-terraform-plan-risk-checker">Read the code and design notes</a></p></div>
+</article>
+<article class="proj">
+<a class="can" style="--c:#a8650a" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/07-openshift-argocd-gitops-lab"><h3>OpenShift + Argo CD GitOps lab</h3><span>OpenShift, Argo CD, GitOps, Kustomize, Python, GitHub Actions</span></a>
+<div><p>An app-of-apps / ApplicationSet GitOps layout with OpenShift-aware manifests, plus an offline validator that fails CI before Argo CD ever syncs a broken or insecure manifest.</p>
+<ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>CI gated</li></ul>
+<p>It encodes the checks first OpenShift rollouts usually miss: automated prune/self-heal, restricted-v2 SCC-compatible security contexts, edge-TLS Routes and pinned images. Manifests and validator are real and run offline; no live OpenShift cluster was used.</p>
+<p><a href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/07-openshift-argocd-gitops-lab">Read the code and design notes</a></p></div>
+</article>
+<article class="proj">
 <a class="can" style="--c:var(--coral)" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/06-k8s-deployment-safety-checker"><h3>Kubernetes deployment safety checker</h3><span>Python, Kubernetes, GitHub Actions, DevSecOps</span></a>
 <div><p>A CLI that checks Deployment manifests for the production-readiness issues that most often cause incidents, before they reach a cluster.</p>
 <ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>Built</li><li>CI gated</li></ul>
