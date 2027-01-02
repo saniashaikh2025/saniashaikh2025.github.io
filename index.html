@@ -165,6 +165,13 @@ nav div{gap:0 20px}
 <p class="sub">Personal projects you can open, read and run. None of this is employer or client code.</p>
 <!-- Newest project first. Copy one article to add another, and set --c to var(--coral), var(--teal), var(--blue) or #a8650a. -->
 <article class="proj">
+<a class="can" style="--c:var(--teal)" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/09-devsecops-pipeline-guard"><h3>DevSecOps pipeline guard</h3><span>DevSecOps, GitHub Actions security, supply-chain, OIDC, Python</span></a>
+<div><p>A dependency-free checker that flags CI/CD supply-chain mistakes in GitHub Actions workflows before they reach a runner.</p>
+<ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>CI gated</li></ul>
+<p>It catches write-all token permissions, mutable action tags, pwn-request checkouts, echoed secrets, pipe-to-shell, script injection and long-lived cloud keys (prefer OIDC). Text-based analysis; it complements CodeQL/Trivy/Gitleaks, it does not replace them.</p>
+<p><a href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/09-devsecops-pipeline-guard">Read the code and design notes</a></p></div>
+</article>
+<article class="proj">
 <a class="can" style="--c:var(--blue)" href="https://github.com/saniashaikh2025/devops-platform-portfolio/tree/main/08-terraform-plan-risk-checker"><h3>Terraform plan risk checker</h3><span>Terraform, AWS, GCP, Python, CI/CD, DevSecOps</span></a>
 <div><p>A pre-apply gate that reads <code>terraform show -json</code> output and flags the changes reviewers most often miss in a long plan.</p>
 <ul class="steps" aria-label="Checks on every change"><li>Tested</li><li>CI gated</li></ul>
